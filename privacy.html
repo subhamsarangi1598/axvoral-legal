@@ -4,97 +4,198 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Axvoral Privacy Policy</title>
+    <style>
+        body { margin: 0; font: 1rem/1.6 system-ui, sans-serif; color: #242424; background: white; }
+        main { max-width: 72ch; margin: auto; padding: 2rem 1.25rem 4rem; overflow-wrap: anywhere; }
+        h1, h2, h3 { line-height: 1.25; }
+        h1 { margin: 0; font-size: 2rem; }
+        h2 { margin: 2rem 0 .75rem; font-size: 1.35rem; }
+        h3 { margin: 1.25rem 0 .5rem; font-size: 1.05rem; }
+        p, ul { margin: .5rem 0 1rem; }
+        ul { padding-left: 1.25rem; }
+        li + li { margin-top: .5rem; }
+        a { color: #144fa2; text-underline-offset: .15em; }
+        nav a { display: inline-block; padding: .35rem 1rem .35rem 0; }
+        :target { scroll-margin-top: 1rem; }
+    </style>
 </head>
 <body>
     <main>
         <h1>Axvoral Privacy Policy</h1>
+        <p><strong>Effective date:</strong> The date this version is first published<br>
+            <strong>Last updated:</strong> <time datetime="2026-12-30">30 December 2026</time></p>
+        <nav aria-label="Privacy shortcuts">
+            <a href="#permissions">Photo access</a>
+            <a href="#how-long-we-keep-information">Message retention</a>
+            <a href="#deleting-your-axvoral-account">Delete your account</a>
+            <a href="#grievances">Contact us</a>
+        </nav>
 
         <section aria-labelledby="who-we-are">
             <h2 id="who-we-are">1. Who We Are</h2>
-            <p>Axvoral is operated by Axvoral Tech Private Limited. This Privacy Policy explains what information we collect when you use Axvoral, how we use it, who we share it with, and how you can request deletion.</p>
+            <p>Axvoral is an independently developed and operated messaging application based in India. This policy explains what we collect, why we need it, who can see it, and what happens when you delete a message or your account.</p>
             <p>For privacy questions, contact us at <a href="mailto:axvoral@gmail.com">axvoral@gmail.com</a>.</p>
         </section>
 
         <section aria-labelledby="no-ads-or-sale">
-            <h2 id="no-ads-or-sale">No Ads or Data Sales</h2>
-            <p>Axvoral does not show ads in the app. We do not sell your personal information, including your Axvoral ID, or share it with third parties for advertising. Your Axvoral ID helps people find and connect with you inside Axvoral.</p>
+            <h2 id="no-ads-or-sale">2. No Ads or Data Sales</h2>
+            <p>Axvoral does not show ads. We do not sell your personal information, including your Axvoral ID, or share it with third parties for advertising.</p>
         </section>
 
         <section aria-labelledby="information-we-collect">
-            <h2 id="information-we-collect">2. What Information We Collect</h2>
-            <h3>Google Sign-In and Account Details</h3>
-            <p>When you sign in with Google, Axvoral uses a sign-in token to verify your account. We save your email address and the account identifier Google provides so we can recognize your account when you sign in again. Axvoral does not receive your Google password.</p>
-            <p>We also save your chosen display name, your Axvoral ID, and your profile photo if you add one.</p>
-
-            <h3>Axvoral PIN and Password</h3>
-            <p>You create a PIN and password during Axvoral account setup. These are separate from your Google password. Axvoral sends them to its server to complete setup. In our account database, we store a bcrypt hash of each, which is a value derived from the original, rather than storing the PIN or password itself.</p>
-
-            <h3>Messages, Stories, and Shared Files</h3>
-            <p>When you send a message or post a story, Axvoral processes the content you choose to share. This can include text, captions, photos, videos, voice messages, and documents. We also process details such as who sent a message, who it was sent to, and when it was sent. We use this information to deliver messages and files to their intended recipients and show stories to people allowed to view them.</p>
-
-            <h3>Camera, Microphone, and Photo Access</h3>
-            <p>Axvoral may ask to use your camera so you can take photos, record videos, or scan an Axvoral QR code. It may ask to use your microphone so you can record voice messages or capture sound in videos. It may also ask for access to photos and videos on your device so you can browse your gallery and choose what to share.</p>
-
-            <h3>Push Notifications</h3>
-            <p>Axvoral stores a notification token for your device so we can send alerts, such as new messages and friend requests, to the right device. We use Google's Firebase Cloud Messaging to deliver those alerts. The information sent for an alert may include the sender's name and a message preview or friend request details.</p>
-
-            <h3>Reports and Safety</h3>
-            <p>When you report another account, we save which accounts are involved, the reason you selected, and any details you add. We may also save the text of up to 20 recent messages from that conversation, along with who sent them and when, to help us review the report. This copy may remain even if the original message is later edited or deleted.</p>
-
-            <h3>Friend Connections and Activity Status</h3>
-            <p>We keep records of friend requests you send or receive, your accepted connections, and accounts you block. We use this information to manage your connections and apply your block choices. Axvoral also tracks whether your account is active and records when it was last active. Who can see your activity status depends on your privacy settings.</p>
-
-            <h3>Link Previews</h3>
-            <p>When Axvoral generates a preview for a shared link, the app sends the link to our server. Our server may request the linked page or contact a service such as YouTube to get the title and thumbnail. That website or service may receive the link or video identifier needed to create the preview. We don't send the rest of your conversation to those sites to generate it.</p>
+            <h2 id="information-we-collect">3. Information We Collect and Why</h2>
+            <ul>
+                <li><strong>Google Sign-In.</strong> We use a Google sign-in token to verify your identity. We save your email address and Google account identifier to recognize you when you return. We never receive your Google password.</li>
+                <li><strong>Profile.</strong> Your display name, Axvoral ID and optional profile photo help friends find and recognize you.</li>
+                <li><strong>Axvoral PIN and password.</strong> You create these separately from your Google password. We send them to our server during setup to protect access to your account. We store <a href="#how-we-protect-information">hashes</a> instead of the original values.</li>
+                <li><strong>Chats and shared files.</strong> We process text, captions, reactions, photos, videos, voice messages, GIFs, stickers and documents to deliver what you send. We record who sent each message, the recipient, timestamps and delivery or read status to show your conversation history and message status.</li>
+                <li><strong>Connections.</strong> We save friend requests, friendships, blocked accounts and privacy preferences to manage connections and apply your choices.</li>
+                <li><strong>Activity.</strong> We track whether you are online and when you were last active so we can display your status according to your privacy settings.</li>
+                <li><strong>Stories.</strong> We process the media and captions you post and record views so friends can see Stories and the person who posted a Story can see who viewed it.</li>
+                <li><strong>Notifications.</strong> We register a notification token, device manufacturer, model and platform so we can identify the device and send alerts for messages and friend requests.</li>
+            </ul>
         </section>
 
-        <section aria-labelledby="stored-on-your-device">
-            <h2 id="stored-on-your-device">3. Information Stored on Your Device</h2>
-            <p>Axvoral saves some chat history, profile photos, and downloaded files on your device so they can be available offline. Photos and videos can also be saved to your Gallery depending on your settings, and downloaded documents may appear in your file manager. These Gallery and Downloads copies are separate from the copies Axvoral keeps inside the app. You can manage them from your Gallery or file manager.</p>
-            <p>You can turn off automatic Gallery saving in <strong>Profile &rarr; Chats &rarr; Media &amp; Storage &rarr; Save Media to Gallery</strong>. Turning it off stops new photos and videos from being copied to Gallery. It doesn't remove copies already saved there.</p>
+        <section aria-labelledby="permissions">
+            <h2 id="permissions">4. Photos, Camera, Microphone and Notifications</h2>
+            <p><strong>Axvoral does not automatically upload your gallery.</strong> For chat attachments and profile photos, you can choose items with Android's photo picker. For Stories, Axvoral may request access to photos and videos to show previews in its own gallery. Depending on your Android version and permission choice, this may let Axvoral read selected items or your full photo and video library on the device.</p>
+            <p>Opening the gallery does not post anything. We upload the items you choose to send, post as a Story or use as a profile photo.</p>
+            <ul>
+                <li><strong>Camera:</strong> Take photos, record video or scan an Axvoral QR code.</li>
+                <li><strong>Microphone:</strong> Record voice messages or include sound in videos.</li>
+                <li><strong>Notifications:</strong> Show alerts on your device. Depending on your settings, a preview may appear on the lock screen.</li>
+            </ul>
+            <p>You can change these permissions in Android's settings for Axvoral. Turning off a permission may limit the related feature. It does not delete content you already shared.</p>
         </section>
 
         <section aria-labelledby="who-we-share-information-with">
-            <h2 id="who-we-share-information-with">4. Who We Share Information With</h2>
-            <h3>Other Axvoral Users</h3>
-            <p>When you send a message or file, Axvoral makes it available to the people you send it to. Stories are visible to the people allowed to view them. If you view someone else's story, the person who posted it may see your account in their viewer list. When someone finds you using your Axvoral ID, they can see your display name and, where your privacy settings allow it, your profile photo.</p>
-
-            <h3>Outside Services</h3>
-            <p>We use Google Sign-In to verify your identity when you sign in with Google, and Firebase Cloud Messaging to deliver notifications. When Axvoral generates a link preview, our server may contact the linked website or a service such as YouTube for the title and thumbnail.</p>
+            <h2 id="who-we-share-information-with">5. Who Can See What You Share</h2>
+            <p>People who find you by your Axvoral ID can see your display name and, where your settings allow, your profile photo. We deliver chats and attachments to the people you send them to. Your Stories are visible to eligible friends. If you view a Story, its author may see your account in the viewer list.</p>
+            <p>Recipients may keep separate copies, such as screenshots or downloaded files. Deleting content from Axvoral cannot erase those copies.</p>
         </section>
 
-        <section aria-labelledby="how-long-we-keep-information">
-            <h2 id="how-long-we-keep-information">5. How Long We Keep Information</h2>
-            <h3>Stories</h3>
-            <p>Stories are available for up to 24 hours after posting, unless you delete them sooner. Once a story expires or is deleted, our server stops making it available. A scheduled cleanup then removes the story record, its uploaded photo or video, and its thumbnail from our server. This does not remove copies someone already saved separately on their device.</p>
-
-            <h3>Messages</h3>
-            <p>Ordinary messages do not expire automatically. When a disappearing-message timer is enabled, it applies to new messages sent while that timer is in effect. When a message expires, its content stops appearing in the chat for both people.</p>
-            <p><strong>Delete for Me</strong> hides the message from your view only. <strong>Delete for Everyone</strong> removes the message content from both people's chat views. Expiring a message or deleting it from a chat does not automatically erase its text from our servers.</p>
-
-            <h3>Attachments</h3>
-            <p>We store uploaded files, such as photos, videos, and documents, on our servers so recipients can download them. For eligible attachments, we may remove the server copy after both the sender's and recipient's devices confirm they have saved it. Scheduled cleanup can also remove attachments from messages that expire or are deleted for everyone.</p>
-            <p>Removing the server copy does not erase copies already saved on someone's device. Once the server copy is removed, the file may no longer be available to download again on another device.</p>
-        </section>
-
-        <section aria-labelledby="deleting-your-axvoral-account">
-            <h2 id="deleting-your-axvoral-account">6. Deleting Your Axvoral Account</h2>
-            <p>To delete your Axvoral account, open <strong>Profile &rarr; Delete Account</strong> and follow the confirmation steps. Uninstalling Axvoral does not delete your account. Deleting your Axvoral account does not delete your Google account.</p>
-
-            <h3>What Gets Removed and What Can Stay</h3>
-            <p>When we delete your Axvoral account, we remove your email address, display name, Axvoral ID, Google account identifier, and the stored hashes of your Axvoral PIN and password. We also end your active Axvoral sessions.</p>
-            <p>Messages you previously sent may remain on our servers after these account details are removed. Deleting your account does not remove files that other people already saved on their devices.</p>
-
-            <h3 id="request-account-deletion">Request Account Deletion Without the App</h3>
-            <p>Send your deletion request to <a href="mailto:axvoral@gmail.com?subject=Delete%20my%20Axvoral%20account">axvoral@gmail.com</a> from the same Google email address you use to sign in to Axvoral. Use the subject <strong>Delete my Axvoral account</strong> and include your Axvoral ID if you know it. <strong>Do not include your PIN, password, or verification codes.</strong></p>
-            <p>Sending an email starts a request and does not automatically delete your account. Account ownership must be verified before the request can be processed.</p>
+        <section aria-labelledby="stored-on-your-device">
+            <h2 id="stored-on-your-device">6. Information Stored on Your Device</h2>
+            <p>Axvoral saves some chat history, profile photos and downloaded files inside the app for offline use. Photos and videos may also be saved to your Gallery, and documents may appear in Downloads. You can manage those separate copies in your Gallery or file manager.</p>
+            <p>To stop new automatic Gallery copies, turn off <strong>Profile &rarr; Chats &rarr; Media &amp; Storage &rarr; Save Media to Gallery</strong>. This does not remove files already saved there.</p>
         </section>
 
         <section aria-labelledby="how-we-protect-information">
             <h2 id="how-we-protect-information">7. How We Protect Your Information</h2>
-            <p>To download a private chat attachment, you must be signed in. Axvoral checks that your account has permission to access the requested file.</p>
-            <p>On Android, Axvoral encrypts the sign-in token saved on your device using a key protected by Android Keystore. Our server stores a hash of that token rather than the token itself. It rejects expired sessions and sessions that ended when you signed out.</p>
-            <p>We store your Axvoral PIN and password as bcrypt hashes in our account database rather than storing the original values there.</p>
+            <p>Axvoral uses HTTPS to protect information as it travels between the app and our servers. Our servers process message content to deliver and store conversations.</p>
+            <p>To download a private chat attachment, you must sign in. Our server checks that your account has permission to access the file.</p>
+            <p>On Android, Axvoral encrypts your saved sign-in token using a key protected by Android Keystore. Our server stores a hash of the token and rejects expired or signed-out sessions. We use bcrypt to store hashes of your Axvoral PIN and password. A hash lets us check a value without keeping the original in the account database.</p>
+        </section>
+
+        <section aria-labelledby="how-long-we-keep-information">
+            <h2 id="how-long-we-keep-information">8. How Long We Keep Messages</h2>
+            <p><strong>Removing a message from a chat does not automatically erase its text from our servers.</strong> We do not currently have a fixed deadline for permanently deleting stored message text.</p>
+            <ul>
+                <li><strong>Ordinary messages</strong> have no automatic expiry. We keep them so you and the recipient can revisit your conversation.</li>
+                <li><strong>Disappearing messages:</strong> A timer applies to new messages sent while it is on. When the timer expires, the content stops appearing in both chats. Turning the timer on does not change earlier messages.</li>
+                <li><strong>Delete for Me</strong> hides the message from your view only.</li>
+                <li><strong>Delete for Everyone</strong> removes the content from both chat views. A notice may remain showing that a message was deleted.</li>
+            </ul>
+            <p>Files and copies saved with a report follow the separate rules below.</p>
+        </section>
+
+        <section aria-labelledby="attachments">
+            <h2 id="attachments">9. Photos, Videos, Voice Messages and Other Files</h2>
+            <p>We store files on our servers so the recipient can download them. For eligible photos, videos and documents, both devices must confirm that they saved the file before the usual cleanup can start. The file becomes eligible for removal five minutes after the later confirmation. Actual removal can take longer.</p>
+            <p>If a recipient never downloads an ordinary photo or video, or a confirmation is missing, the server copy may remain indefinitely. There is currently no fixed maximum for those files. Voice message delivery files have a separate cleanup process after a successful save or expiry.</p>
+            <p>Scheduled cleanup also handles files attached to expired messages and messages deleted for everyone. When a server copy is removed, it may no longer be available to download on another device. This does not erase a copy already saved on a phone.</p>
+        </section>
+
+        <section aria-labelledby="stories">
+            <h2 id="stories">10. Stories</h2>
+            <p>Stories are available for up to 24 hours after posting unless you delete them sooner. Once a Story expires or you delete it, our server stops showing it. A scheduled process checks for these Stories every minute and removes their records, media and thumbnails in batches. Removal may take longer if there is a backlog or an error.</p>
+        </section>
+
+        <section aria-labelledby="deleting-your-axvoral-account">
+            <h2 id="deleting-your-axvoral-account">11. Deleting Your Axvoral Account</h2>
+            <p>Open <strong>Profile &rarr; Delete Account</strong> and follow the confirmation steps. Treat this as permanent. Uninstalling the app does not delete your account. Deleting your Axvoral account does not delete your Google account.</p>
+
+            <h3>What we remove</h3>
+            <p>After successful deletion, we end your active sessions and remove the following from your account records:</p>
+            <ul>
+                <li>Your email address, Google account identifier, display name, Axvoral ID, last-seen time, and PIN and password hashes.</li>
+                <li>Friendships, friend requests, block records, privacy settings and notification preferences.</li>
+                <li>Registered devices and notification tokens associated with your account.</li>
+                <li>Profile photo and Story records, including Story views. We also start removing your profile and Story files and thumbnails from our servers.</li>
+            </ul>
+
+            <h3>What can remain</h3>
+            <p><strong>Deleting your account does not erase the other person's conversation history.</strong> Recipients can still see earlier messages under &ldquo;Deleted account&rdquo;. Your messages may contain identifying details you shared. We keep an internal record that the account was deleted so earlier conversations can still be displayed. An old account identifier may remain separately reserved to prevent immediate reuse.</p>
+            <p>Message text may remain on our servers without a fixed deletion deadline. Chat attachments follow the <a href="#attachments">file cleanup rules</a>. Deletion does not erase other people's saved copies, separate <a href="#reports">report evidence</a> or existing <a href="#backups">backups</a>. We may also have to preserve specific records by law.</p>
+
+            <h3 id="request-account-deletion">Request account deletion without the app</h3>
+            <p>Email <a href="mailto:axvoral@gmail.com?subject=Delete%20my%20Axvoral%20account">axvoral@gmail.com</a> from the Google email address you use for Axvoral. Use the subject <strong>Delete my Axvoral account</strong>. Include your Axvoral ID if you know it.</p>
+            <p>Sending an email starts a request. We verify account ownership before processing it. Our goal is to process verified requests within seven days of verification. We may need to contact you if we cannot confirm ownership. <strong>Never send a PIN, password or verification code.</strong></p>
+        </section>
+
+        <section aria-labelledby="reports">
+            <h2 id="reports">12. Reports and Safety</h2>
+            <p>If you report an account, we record the accounts involved, the reason for the report and any details you provide. We may also save a separate copy of the text of <strong>up to 20 recent messages</strong> from that conversation, including who sent them and when. This helps us understand what happened and investigate abuse.</p>
+            <p>The Grievance Officer reviews reports. Only people authorized to investigate safety issues should review this evidence. A report copy may remain after a message is edited, deleted or expires, or after an account is deleted. There is currently no fixed automatic deletion deadline for report evidence. Some records may need to be preserved for an investigation, appeal or legal requirement.</p>
+        </section>
+
+        <section aria-labelledby="technical-logs">
+            <h2 id="technical-logs">13. Security and Technical Logs</h2>
+            <p>Our servers and hosting provider process connection information, such as IP addresses, to handle requests. Technical logs may include timestamps, request results, account or file identifiers and error details. We use these records to investigate failures, detect abuse and protect accounts, not for advertising.</p>
+            <p>Log retention can vary by system and legal requirements. There is no single deletion period for all logs. Please do not include passwords, private messages or verification codes in troubleshooting reports.</p>
+        </section>
+
+        <section aria-labelledby="providers">
+            <h2 id="providers">14. Services We Use</h2>
+            <ul>
+                <li><strong>Hostinger</strong> hosts the server that runs Axvoral, its database and uploaded file storage.</li>
+                <li><strong>Google Sign-In</strong> helps verify your identity. We receive your Google account identifier and email address as described above.</li>
+                <li><strong>Firebase Cloud Messaging</strong> delivers alerts to your device. An alert may include the sender's name, a message preview or friend request details.</li>
+            </ul>
+            <h3>Link previews</h3>
+            <p>To show a link preview, the app sends the link to our server. Our server may contact the linked website or a service such as YouTube for a title and thumbnail. The site may receive the link or video identifier. We do not send the rest of your conversation to generate the preview.</p>
+        </section>
+
+        <section aria-labelledby="processing-locations">
+            <h2 id="processing-locations">15. Where Information Is Processed</h2>
+            <p>Our primary server is in Mumbai, India. Services such as Google Sign-In and Firebase Cloud Messaging may process information outside India when they provide their services. You can read more in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase's privacy documentation</a>.</p>
+        </section>
+
+        <section aria-labelledby="backups">
+            <h2 id="backups">16. Backups</h2>
+            <p>We may make encrypted backup copies of the database and uploaded files to recover from data loss. Deleting information from the live service does not change a backup made earlier. That copy can remain until the backup is removed or replaced. We do not currently have a fixed automatic deletion schedule for our own backups.</p>
+        </section>
+
+        <section aria-labelledby="children">
+            <h2 id="children">17. Children's Privacy</h2>
+            <p>Axvoral is for people aged 18 and over. People under 18 may not create or use an account, even with parental permission. We ask users to confirm their age during sign-up.</p>
+            <p>If you believe someone under 18 is using Axvoral, <a href="#grievances">contact us</a> with the account's Axvoral ID if known. We can investigate and may suspend or close the account. Do not send a child's identity documents or private photos.</p>
+        </section>
+
+        <section aria-labelledby="privacy-choices">
+            <h2 id="privacy-choices">18. Your Privacy Choices and Requests</h2>
+            <p>You can edit your profile, change privacy settings, block users and manage permissions on your device. You can also <a href="#request-account-deletion">request account deletion without the app</a>.</p>
+            <p>Email <a href="mailto:axvoral@gmail.com?subject=Privacy%20request">axvoral@gmail.com</a> to ask what personal information we hold about you, request access, correct inaccurate details, request erasure or withdraw consent where processing depends on it. Tell us what you want to change. We may need to verify your identity first.</p>
+            <p>Withdrawing consent may affect features that need the information. It does not undo earlier processing. If we cannot complete a request, for example because we must preserve a record or protect someone else's privacy, we will explain the reason where permitted.</p>
+        </section>
+
+        <section aria-labelledby="legal-requests">
+            <h2 id="legal-requests">19. Legal Requests</h2>
+            <p>We may need to preserve or disclose information in response to a binding court order, a lawful request from an authorized government agency or another legal obligation. We check the authority and scope of the request and limit disclosure to what is required. A request from a private individual alone does not give them access to another person's account or messages.</p>
+        </section>
+
+        <section aria-labelledby="policy-changes">
+            <h2 id="policy-changes">20. Changes to This Policy</h2>
+            <p>We publish revisions on this page and update the date at the top. For important changes, we will provide additional notice as required. You can contact us if you have questions about how a change affects you.</p>
+        </section>
+
+        <section aria-labelledby="grievances">
+            <h2 id="grievances">21. Privacy Complaints and Grievance Officer</h2>
+            <p><strong>Grievance Officer:</strong> Subham Sarangi<br>
+                <strong>Email:</strong> <a href="mailto:axvoral@gmail.com?subject=Axvoral%20privacy%20complaint">axvoral@gmail.com</a></p>
+            <p>To raise a complaint, describe what happened, when it happened, the relevant Axvoral ID if known and the outcome you are seeking. For an urgent safety issue, say so in the subject line. You can also use <strong>Report</strong> in the app where available.</p>
+            <p>We review complaints, may ask for details needed to investigate and respond using the contact information you provide. We follow applicable complaint deadlines, including shorter deadlines for urgent cases. Contacting us does not prevent you from using an available appeal process or contacting the relevant authority.</p>
+            <p><strong>Do not send passwords, PINs, one-time codes, intimate images or copies of illegal material.</strong></p>
         </section>
     </main>
 </body>
